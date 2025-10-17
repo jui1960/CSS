@@ -1,0 +1,66 @@
+
+.card-container{
+    box-sizing: border-box;
+    display: flex;
+    margin: 40px;
+    padding: 15px;
+    flex-wrap: wrap;
+}
+.card{
+    width: 400px;
+    border: 2px solid black;
+    box-shadow: 2px 4px 6px rebeccapurple;
+    box-sizing: border-box;
+}
+.image img{
+    width: 50%;
+    padding: 0px 10px;
+   
+    float: left;
+}
+.name{
+    float: right;
+    color: rgb(14, 2, 2);
+    font-size: 20px;
+    text-align: center;
+    padding: 140px 25px;  
+}
+.clear{
+    clear: both;
+}
+.card-body{
+    background-color:aqua;
+}
+.card-body .title{
+    font-size: 1.5rem;
+    text-align: center;
+    padding: 0px 10px;
+    color: rgb(14, 10, 2);
+}
+.card-body .card-description{
+   padding: 5px;
+   text-align: justify;
+   line-height: 1.5;
+}
+.card:hover{
+    box-shadow: 6px 5px 7px rgb(250, 125, 8);
+}
+.card-body .title:hover{
+    color: red;
+    text-shadow: 2px 4px 4px rgb(131, 5, 87);
+    cursor: progress;
+}
+.card-body .card-description:hover{
+    color: rgb(221, 15, 128);
+    font-weight: bold;
+    text-shadow: 4px 5px 6px blueviolet;
+    cursor: pointer;
+}
+.name:hover{
+    color: rgb(240, 18, 18);
+    text-shadow: 5px 6px 7px rgb(59, 79, 190);
+    cursor: zoom-out;
+}
+.image:hover{
+    box-shadow: 4px 6px 8px black;
+}

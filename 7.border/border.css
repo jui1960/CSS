@@ -1,0 +1,22 @@
+
+h1,h2,h3{
+    border-left: 5px green solid;
+    border-top: 7px yellow dotted;
+    border-bottom: 7px rebeccapurple dotted;
+    border-right: 7px red solid;
+    width: 250px;
+    margin-top: 100px;
+    padding-left: 100px;
+}
+h4{
+    font-size: 2rem;
+    background-color: red;
+    color: blue;
+    height: 60px;
+    width: 30rem;
+    margin: 100px 15px 10px 9px;
+    padding: 100px 15px 11px 8px;
+    border: 2rem gray solid;
+    border-top-left-radius:30px ;
+    border-bottom-left-radius: 30px;
+}

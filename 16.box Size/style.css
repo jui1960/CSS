@@ -1,0 +1,22 @@
+.class1{
+    background-color: red;
+    height: 300px;
+    width: 50%;
+    box-sizing: border-box;
+    border: 5px solid black;
+    float: left;
+    padding: 10px;
+   
+}
+.class2{
+    background-color: rgb(47, 194, 72);
+    height: 300px;
+    width: 50%;
+    float: left;
+    box-sizing:border-box;
+    border: 5px solid gray;
+    padding: 10px;
+  
+   
+
+}

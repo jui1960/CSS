@@ -1,0 +1,18 @@
+p:hover{
+    background-color: aqua;
+    color: red;
+    
+}
+p::first-line{
+    color: rgb(44, 206, 22);
+    font-size: 5rem;
+    max-width: 600px;
+    
+   
+}
+p::after{
+    content: ">";
+}
+p::before{
+    content: "<";
+}

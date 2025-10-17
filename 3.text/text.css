@@ -1,0 +1,27 @@
+.align{
+    text-align: center;
+    text-decoration: underline;
+    text-transform: capitalize;
+
+
+}
+.decoration{
+    color: rgb(10, 7, 7);
+    text-indent: 5rem;
+    text-transform: capitalize;
+    text-shadow: 1px 1px gray;
+    word-spacing: 10px;
+    text-decoration: line-through;
+}
+
+  
+.love{
+    color: red;
+    font-size: 5rem;
+}
+.flower{
+    font-size: 5rem;
+}
+
+   
+

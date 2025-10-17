@@ -1,0 +1,57 @@
+*{
+    box-sizing: border-box;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.column{
+    width: 25%;
+    padding: 10px;
+    border: solid;
+}
+/* @media screen and (min-width:400px) {
+    .column{
+        width: 100%;
+    }
+    
+}
+@media screen and (min-width:768px) {
+    .column{
+        width: 50%;
+    }
+    
+}
+@media screen and (min-width:992px) {
+    .column{
+        width: 25%;
+    }
+    
+} */
+ @media screen and (max-width:992px) {
+    .column{
+        width: 50%;
+    }
+    
+}
+@media screen and (max-width:768px) {
+    .row{
+        flex-direction: column;
+    }
+    
+} 
+    @media screen and (max-width:600px) {
+    .column{
+        width: 50%;
+    }
+    
+}
+
+
+/* max-width:992px ar mane holo..
+992px er kom screen a kaj krbe ......
+Boro theke sotor dike jbee*/
+
+/* min-width:600 px ar mane holo..
+600px er beshi screen a kaj krbe..
+soto the boror dike jbeee*/

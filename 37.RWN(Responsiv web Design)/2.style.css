@@ -1,0 +1,23 @@
+*{
+    box-sizing: border-box;
+    
+}
+@media screen and (min-width:600px){  /*media screen and min-width:600px er mane holo ami oisokol screen a kaj korbe  jar width 700px ba tar chaia beshi-----prothome scrren er size bole dite hobee,,tarpor property bole dite hbe,,then kaj korte hbe*/
+   
+    /*media screen and max-width:600px er mane holo ami oisokol screen a kaj korbe  jar width 600px ba tar chaia kom-----prothome scrren er size bole dite hobee,,tarpor property bole dite hbe,,then kaj korte hbe*/
+   body{
+    background-color: aqua;
+   }
+   h1{
+    color: blueviolet;
+   }
+   h2{
+    visibility: hidden;
+   }
+    
+}
+@media screen and (min-width:900px) {
+   body{
+    background-color: blue;
+   }
+}

@@ -1,0 +1,17 @@
+.div1{
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+    margin: 0 auto; /*block eliment ke center a ane*/
+    margin-top: 50px;
+    transition: 3s; 
+}
+h1{
+    text-align: center;
+    padding-top:60px;
+}
+.div1:hover{
+    background-color: palevioletred;
+    
+    transform: translate(150px, -250px) ;
+}

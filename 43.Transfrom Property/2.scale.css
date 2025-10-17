@@ -1,0 +1,14 @@
+.div1{
+    height: 200px;
+    width: 200px;
+    background-color: rgb(13, 20, 20);
+    margin: 0 auto;
+    margin-top: 200px;
+    transform: scale(1.2) ; /* scale(1.2) er mane holo ..original size er thke 1.2 boro hbe*/
+}
+.div1:hover{
+    transform: scale(2);
+    background-color: aqua;
+    box-shadow: 3px 2px 5px red;
+    transition: 1s;
+}

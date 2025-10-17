@@ -1,0 +1,39 @@
+.nav-menu{
+   background-color: rgb(79, 214, 37);
+   display: flex;
+   justify-content: flex-end;
+   padding: 1% 7%;
+}
+.nav-menu a{
+    text-decoration: none;
+    padding: 20px;
+    color: white;
+}
+.nav-menu a:hover{
+   color: aqua;
+}
+.container{
+    position: relative;
+    padding-top: 20px;
+    display: inline;
+}
+.content{
+    position: absolute;
+    top: 40px;
+    right: 0px;
+    min-width: 100px;
+    background-color: rgb(107, 219, 14);
+    display: none;
+    border-radius: 7px;
+}
+.content a{
+    display: block;
+}
+.container:hover .content{
+    display: block;
+      
+}
+.content a:hover{
+    background-color: gray;
+    border-radius: 7px;
+}

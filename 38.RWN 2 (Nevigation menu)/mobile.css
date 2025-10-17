@@ -1,0 +1,9 @@
+    .nav-menu{
+        flex-direction: column;
+    }
+    .nav-menu a{
+        background-color: rgb(11, 63, 109);
+        margin: 10px 0px;
+        text-align: center;
+        transition: 0.3s;
+    }

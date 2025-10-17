@@ -1,0 +1,32 @@
+body{
+    background-color: aqua;
+}
+a{
+    background-color: rgb(204, 173, 173);
+    text-decoration:underline ;
+    padding: 20px;
+    
+   
+}
+/*alada alada kore hover nite hobe*/
+.my-link:hover,input:hover{          
+    
+    color:rgb(241, 11, 11);
+    background-color: black;
+    text-decoration: line-through;
+
+}
+.demo:hover{
+    background-color: rgb(19, 8, 8);
+    color: white;
+}
+.demo1 p:hover{
+    background-color: black;
+    color: white;
+    text-decoration: underline;
+    
+
+    
+   
+}
+

@@ -1,0 +1,100 @@
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}
+
+.logo img{
+    text-align: left;
+}
+.head h1{
+    text-align: right;
+    margin-top:10px;
+    margin-right: 20px;
+}
+.nav-menu {
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+/* About me section start */
+ .about-me{
+    background-color: rgb(178, 178, 209);
+ }
+ .dot-hori{
+    width: 18%;
+ }
+ .image img{
+    margin-top:11% ;
+    height: 190px;
+}
+.about-des p{
+    color: white;
+    font-size: 1.1rem;
+    
+}
+/* About me section end */
+
+/* profesional experience start */
+
+.profesional-experiance .skil .card{
+    width: 100%;
+}
+/* /* profesional experience end */
+
+
+/* <!-- .Achivment-container section start --> */
+.achivement-contact{
+    background-color: rgb(178, 178, 209);
+}
+.achivement{
+    padding-right: 50px;
+
+}
+.achivement .dot-horii{
+    margin-bottom: 40px;
+}
+/* .achivement-contact .contact button{
+        font-size: 1.1rem;
+        background-color: white;
+        color: black;
+        font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+        padding: 5px;
+        margin: 10px;
+        width: 75px;
+        cursor: pointer;
+} */
+
+/* .contac-link section start */
+.contact-link{
+    text-align: center;
+}
+/*contact -link end*/
+
+
+/*footer start*/
+
+.footer-menu a{
+    display: inline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    color: white;
+    margin: 15px;
+   
+}
+
+
+
+
+
+
+
+/*footer start*/
+

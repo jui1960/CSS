@@ -1,0 +1,79 @@
+img{
+    width: 150px;
+    height: 200px;
+    display: block;
+    margin: 0 auto;
+    margin-top: 50px;
+    border: 5px solid black;
+    border-radius: 50%;
+}
+img{
+    animation-name: juii-image;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+    position: relative;
+    animation-iteration-count: infinite;
+    /* infinitation mane infinity.. animation-iteration-count: 3; er mane 3 bar upor niche jabe */
+    animation-timing-function:linear ;
+    /* animation-timing-function:linear; mane duration ashte jaite..same time lgbe */
+}
+@keyframes juii-image{
+    0%{
+        top:0;
+        left: 0;
+        right: 0;
+        border-color: aqua;
+        box-shadow: 7px 7px 7px rgb(133, 114, 114);
+    }
+    25%{
+        top: 100px;
+        left: 0;
+        right: 0;
+        opacity: 0.7;
+       /* transform: translate(250px, 250px); eitaw use kora jai */
+       border-color: brown;
+       box-shadow: 8px 5px 7px yellow;
+    }
+    50%{
+        top: 0;
+        left: 100px;
+        right: 0;
+        border-color: blueviolet;
+        box-shadow:5px 5px 7px red;
+    }
+    75%{
+        top:-100px;
+        left: 0;
+        border-color: rgb(107, 103, 161);
+        box-shadow: 8px 5px 7px rgb(170, 67, 139);
+    }
+    100%{
+        top: 0;
+        left: -100px;
+        border-color: rgb(134, 75, 75);
+        box-shadow: 8px 5px 7px rgb(175, 23, 168);
+    }
+    /* 0%{
+ border-color: aqua;
+        box-shadow: 7px 7px 7px rgb(133, 114, 114);       
+    }
+    50%{
+        border-color: brown;
+        box-shadow: 8px 5px 7px yellow;
+    }
+    100%{
+        border-color: blueviolet;
+        box-shadow:5px 5px 7px red;
+    } */
+}
+/* 0%{
+    top:0;
+    left: 0;
+    border-color: aqua;
+    box-shadow: 7px 7px 7px rgb(133, 114, 114);
+}
+50%{
+    top: 100px;
+    left: 0;
+    opacity: 0.7;
+   /* transform: translate(250px, 250px); eitaw use kora jai */

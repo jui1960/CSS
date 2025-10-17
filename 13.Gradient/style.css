@@ -1,0 +1,6 @@
+.gradient{
+    height: 90rem;
+    width: 100%;
+    background-image: radial-gradient(circle,red,green,#ddd);
+   
+}

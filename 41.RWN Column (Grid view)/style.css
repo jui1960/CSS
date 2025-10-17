@@ -1,0 +1,91 @@
+*{
+    box-sizing: border-box;
+}
+.header{
+    background-color: rgb(238, 123, 56);
+    color: white;
+    padding: 1% 7%;
+    text-align: center;
+}
+.nav-menu{
+    padding: 1% 5%;
+    background-color: rgb(11, 153, 153);
+}
+.nav-menu a{
+    text-decoration: none;
+    margin: 10px;
+    padding: 5px;
+    color: white;
+    font-size: 1.2rem;
+    display: block;
+}
+
+.main{
+    background-color: aqua;
+    padding: 1% 5%;
+    text-align: justify;
+    word-spacing: 3px;
+   /*text-indent: 2rem; er mane first line 2rem por theke hobe*/
+   /*text-decoration: line-through; er mane text er moddde dag thakbe*/
+}
+.aside{
+    background-color: rgb(245, 186, 186);
+    padding: 1% 5%;
+}
+.head1 ,.head2 ,.head3,.head4{
+    background-color: rgb(177, 118, 231);
+    padding: 10px;
+}
+.footer{
+    background-color: rgb(7, 6, 5);    
+    padding: 1% 2%;
+    display: flex;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: white;
+
+}
+/* for dextop*/
+.col-1 {width: 8.33%;}
+.col-2 {width: 16.66%;}
+.col-3 {width: 25%;}
+.col-4 {width: 33.33%;}
+.col-5 {width: 41.66%;}
+.col-6 {width: 50%;}
+.col-7 {width: 58.33%;}
+.col-8 {width: 66.66%;}
+.col-9 {width: 75%;}
+.col-10 {width: 83.33%;}
+.col-11 {width: 91.66%;}
+.col-12 {width: 100%;}
+
+[class*="col-"]{
+    float: left;
+    padding: 10px;
+}
+.row::after{
+    content: '';
+    clear: both;
+    display: table;
+}
+@media screen  and (max-width:768px){/* screen 768 er niche ashle*/
+    [class*="col-"]{
+        width: 100%;
+        padding: 10px;
+    }
+    .nav-menu a{
+        text-align: center;
+        margin: 10px;
+        padding: 5px;
+        color: rgb(7, 7, 7);
+        font-size: 1.2rem;
+        background-color: aqua;
+    }
+    .nav-menu a:hover{
+        background-color: gray;
+        border-radius: 10px;
+    }
+    
+    
+}
+

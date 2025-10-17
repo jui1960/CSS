@@ -1,0 +1,104 @@
+.col-s-1 {width: 8.33%;}
+.col-s-2 {width: 16.66%;}
+.col-s-3 {width: 25%;}
+.col-s-4 {width: 33.33%;}
+.col-s-5 {width: 41.66%;}
+.col-s-6 {width: 50%;}
+.col-s-7 {width: 58.33%;}
+.col-s-8 {width: 66.66%;}
+.col-s-9 {width: 75%;}
+.col-s-10 {width: 83.33%;}
+.col-s-11 {width: 91.66%;}
+.col-s-12 {width: 100%;}
+.logo img{
+    text-align: left;
+}
+.head h1{
+    text-align: right;
+    margin-top:10px;
+    margin-right: 150px;
+}
+.nav-menu {
+    flex-direction: row;
+    justify-content: flex-end;
+    margin-top: 10px;
+}
+.profile{
+   padding: 130px 10px;
+   position: relative;
+   /* text-align: center; */
+}
+.profile .image1{
+    position: absolute;
+    right: 60px;
+    top: 20px;
+}
+.description p{
+    font-size: 1.1rem;
+}
+.profile .image2{
+    position: absolute;
+    left: 60px;
+    bottom:20px ;
+}
+
+/* About me section start */
+.image{
+    float: right;
+}
+.about-des{
+    float: left;
+}
+.image img{
+    margin-top:20% ;
+    height: 160px;
+}
+.about-me p{
+    text-align: justify;
+}
+.horijental{
+    border: 1px solid black;
+}
+button{
+    float: right;
+        
+}
+/* About me section end */
+
+
+/* profesional experiance start*/ 
+.profesional-experiance .skil .card{
+    margin: 0 auto;
+    width: 50%;
+    padding: 10px;
+} 
+/* profesional experiance start*/
+
+
+/* <!-- .Achivment-container section start --> */
+
+/* contact stat */
+.contact{
+    padding: 1% 4%; 
+}
+.contact button{
+    width: auto;
+}
+.b1{
+    float: left;
+    margin-left: 0;
+ }
+ .b2{
+    float: right;
+    margin-left: 0;
+ }
+
+/* contact end */
+
+.footer-menu a{
+    display: inline;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    color: white;
+    margin: 5px;
+}

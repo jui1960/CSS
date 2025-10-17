@@ -1,0 +1,109 @@
+*{
+    box-sizing: border-box;
+   
+}
+.skill-container{
+    background-color: rgb(114, 114, 114);
+    width: 500px;
+    padding: 20px;
+}
+.skill-container li{
+    list-style-type: none; /* list style type mane..list er age dot chinno chole jabe*/
+    margin: 40px 0;
+    font-weight: bold;
+    text-transform: uppercase;
+    position: relative;
+}
+.skill-container li::before{
+    content: '';
+    background-color: rgb(170,167,173);
+    height: 20px;
+    width: 100%;
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+    border-radius: 1000px;
+}
+.skill-container li::after{
+    content: '';
+    background-color: rgb(196, 199, 187);
+    height: 20px;
+    width: 0;
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+    border-radius: 1000px;
+
+    animation-duration: 3s;
+    animation-delay: 1s;
+    animation-timing-function: linear;
+    /* animation-direction: forward; */
+    animation-fill-mode: forwards;
+    animation-iteration-count: 3;
+}
+.skill-container li.html::after{
+    animation-name: html;
+}
+@keyframes html{
+    100%{
+        width: 90%;
+        background-color: rgb(240, 3, 240);
+    }
+    
+}
+.skill-container li.css::after{
+   animation-name: css;
+}
+@keyframes css{
+    100%{
+        width: 80%;
+        background-color: orange;
+    }
+}
+.skill-container li.js::after{
+    animation-name: js;
+ }
+ @keyframes js{
+     100%{
+         width: 70%;
+         background-color: rgb(2, 92, 7);
+     }
+ }
+ .skill-container li.Boot::after{
+    animation-name: Boot;
+ }
+ @keyframes Boot{
+     100%{
+         width: 60%;
+         background-color: rgb(194, 139, 31);
+     }
+ }
+ .skill-container li.Python::after{
+    animation-name: Python;
+ }
+ @keyframes Python{
+     100%{
+         width: 50%;
+         background-color: rgb(233, 104, 29);
+     }
+ }
+ .skill-container li.Python::after{
+    animation-name: Python;
+ }
+ @keyframes Python{
+     100%{
+         width: 40%;
+         background-color: rgb(52, 161, 138);
+     }
+ }
+ .skill-container li.java::after{
+    animation-name: java;
+ }
+ @keyframes java{
+     100%{
+         width: 95%;
+         background-color: rgb(93, 226, 127);
+     }
+ }
+
+

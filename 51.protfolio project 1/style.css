@@ -1,0 +1,504 @@
+*{
+    box-sizing: border-box;
+    font-family: 'Edu VIC WA NT Beginner';
+    margin: 0;
+    padding: 0;
+}
+.header{
+    background-color: palevioletred;
+    text-align: center;
+    width: 100%;
+    height: auto;
+}
+.logo img{
+    height: 90px;
+    width: 90px;
+    margin: 0 15px;
+}
+.head h1{
+    font-size: 2rem;
+    text-align: center;
+    color: white;
+    margin-bottom: 10px;
+    /* margin-top: 5px; */
+}
+.head h1:hover{
+    color: rgb(12, 12, 12);
+    transition: 0.2s;
+}
+.nav-menu{
+    display: flex;
+    flex-direction: column;
+}
+.nav-menu a{
+    text-decoration: none;
+    border-radius: 10px;
+    margin: 5px;
+    font-weight: bold;
+    padding: 10px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: rgb(241, 178, 189);
+    color: black;
+    transition: 0.5s;
+}
+.nav-menu a:hover{
+    background-color: gray;
+    color: white;
+    padding: 13px;
+}
+
+[class*="col-"]{
+    float: left;
+    padding: 10px; 
+}
+/* mobile er jnno */
+[class*="col-"]{
+    width: 100%;
+}
+.header::after{
+    content: '';
+    clear: both;
+    display: table;
+}
+/* header end */
+
+/* profile section start  */
+.profile{
+    background-color: #dbdbdb;
+}
+.profile img{
+    height: 100px;
+    display: block;
+    margin: 0 auto;
+}
+.image1:hover{
+    rotate: -360deg;
+    transition: 2s;
+}
+.image2:hover{
+    rotate: 360deg;
+    transition: 2s;
+}
+.description{
+    text-align: center;
+}
+.profile h1{
+    font-style: italic;
+    margin: 15px;
+    font-size: 2.5rem;
+}
+.profile h1:hover{
+    color: palevioletred ;
+    text-shadow: 0 3px 7px gray;
+}
+.name{
+    font-size: 1.5rem;
+    font-weight: bold;
+    
+}
+
+.profile p{
+    font-size: 1.1re;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;;
+    margin: 20px;
+    color: #5b0da5;
+}
+.profile p:hover{
+    color: palevioletred;
+    text-shadow: 0 3px 7px gray;
+}
+.profile::after{
+    content: '';
+    display: table;
+    clear: both;
+}
+
+/* profile section end  */
+
+
+
+/* About me section start */
+
+.about-me{
+    background-color: #a3dee4;
+    padding: 10px;
+    text-align: center;
+}
+h2{
+    padding-bottom: 10px;
+    font-family: 'Alatsi';
+}
+.dot-hori{
+    border: 5px dotted;
+    border-bottom: none;
+    width: 25%;
+    margin: 10px auto;
+    text-align: center;
+}
+.image img{
+    height: 130px;
+    border-radius: 100%;
+    border: 2px solid white;
+    box-shadow: 0 4px 7px gray;
+}
+.about-des p{
+    font-family: 'Belleza';
+    /* font-style: italic; */
+    margin: 15px;
+}
+.about-des p:hover{
+    color: rgb(194, 27, 166);
+    text-shadow: 1px 0 8px #726c79;
+}
+.about-des .para{
+    margin-top: 30px;
+}
+.horijental{
+    
+    margin: 15px;
+    border: 2px solid rgb(250, 247, 247);
+    border-bottom: none;
+}
+.about-des a{
+    text-decoration: none;
+    font-family: 'Alegreya SC';
+    font-size: 1.2rem;
+}
+.about-des a:hover{
+    text-decoration: underline;
+    /* text-shadow: none; */
+}
+button{
+   border: none;
+   padding: 10px;
+   margin-top: 20px;
+   border-radius: 6px;
+   background-color: black;
+   color: white;
+   font-weight: bold;
+   cursor: pointer;
+   font-size: 1.2rem;
+   
+}
+button:hover{
+    background-color:white;
+    color: black;
+    transition: 0.5s;
+    font-weight: bolder;
+}
+.about-me::after{
+    content: '';
+    display: table;
+    clear: both;
+}
+
+
+/* About me section end */
+
+
+
+
+/* <!-- profesional experiance start --> */
+.profesional-experiance{
+    background-color: #dbdbdb; 
+    padding: 1% 0;
+}
+.work-experience .card{
+    background-color: #a39e9e;
+    border-radius: 5px;
+    padding: 10px;
+    transition: 0.3s;
+    height: 750px;
+}
+.work-experience .card:hover{
+    box-shadow: 0px 3px 11px 5px black;
+}
+.card-des a{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: white;
+    
+}
+.work-icon img{
+    height: 150px;
+    display: block;
+    margin:5px auto;
+    margin-bottom: 15px;
+    /* text-align: center; */
+    border-radius: 100px;
+    padding: 5px;
+    border: 5px solid white;
+}
+.card-title h2{
+    margin: 0 auto;
+    text-align: center;
+    background-color: #7c7a80;
+    width: 100%;
+    color: white;
+    padding-top:10px;
+
+}
+.card-des{
+    padding-left: 30px;
+}
+.card-des li{
+    margin: 10px;
+    font-family: 'Belleza';
+
+}
+strong{
+    font-family: 'Belleza';
+}
+hr{
+    border-bottom: none;
+    border: 1px solid white;
+    margin: 10px;
+}
+/* skill start */
+.skill-container{
+    padding: 10px;
+}
+.skill-container li{
+    list-style-type: none;
+    font-weight: bolder;
+    margin: 30px 0;
+    position: relative;
+}
+.skill-container li::before{
+   content: '';
+   position: absolute;
+   top: calc(100% + 5px );
+   background-color: rgb(86,86,153);
+   opacity: 0.6;
+   width: 100%;
+   height: 10px;
+   left: 0;
+   border-radius: 1000px;
+}
+.skill-container li::after{
+    content: '';
+    position: absolute;
+    top: calc(100% + 5px );
+    background-color: rgb(86, 86, 153);
+    width: 0;
+    height: 10px;
+    left: 0;
+    border-radius: 1000px;
+    animation-duration: 3s;
+    animation-delay: 2s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    animation-iteration-count: 5;
+ }
+ .skill-container li.html::after{
+    animation-name: html;
+ }
+ @keyframes html{
+    to{
+        width: 95%;
+    }
+ }
+
+ .skill-container li.css::after{
+    animation-name: css;
+ }
+ @keyframes css{
+    to{
+        width: 90%;
+    }
+ }
+
+
+ .skill-container li.boot::after{
+    animation-name: boot;
+ }
+ @keyframes boot{
+    to{
+        width: 70%;
+    }
+ }
+
+
+ .skill-container li.javascript::after{
+    animation-name: javascript;
+ }
+ @keyframes javascript{
+    to{
+        width: 80%;
+    }
+ }
+
+
+ .skill-container li.jquery::after{
+    animation-name: j;
+ }
+ @keyframes j{
+    to{
+        width: 40%;
+    }
+ }
+
+ .skill-container li.python::after{
+    animation-name: p;
+ }
+ @keyframes p{
+    to{
+        width: 60%;
+    }
+ }
+
+ .skill-container li.java::after{
+    animation-name: ja;
+ }
+ @keyframes ja{
+    to{
+        width: 85%;
+    }
+ }
+ .skill-container li.github::after{
+    animation-name: g;
+ }
+ @keyframes g{
+    to{
+        width: 30%;
+    }
+ }
+.profesional-experiance::after{
+    content: '';
+    display: table;
+    clear: both;
+ }
+
+/* <!-- profesional experiance end --> */
+
+/* <!-- .Achivment-container section start --> */
+
+
+/* achivement start */
+.achivement-contact{
+    padding: 1% 7%;
+    background-color: #a3dee4;
+    color: rgb(5, 5, 5);
+    text-align: center;
+}
+.dot-horii{
+    border: 5px dotted;
+    border-bottom: none;
+    width: 25%;
+    margin: 15px auto;
+    margin-bottom: 25px;
+    text-align: center;
+}
+.achivement p{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;;
+    text-align: justify;
+}
+/* achivement end */
+
+/* contact start*/
+.contact{
+    text-align: center;
+}
+.contact input, textarea{
+    width: 100%;
+    padding: 10px;
+    margin: 10px auto;
+    text-align: center;
+    font-size: 1.1rem;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border: none;
+    resize: none;
+    border-radius: 5px;
+}
+.contact button{
+    margin-left: 10px;
+    border-radius: 10px;
+    width: 100px;
+}
+.contact button:hover{
+    background-color: gray;
+    color: white;
+}
+/* contact end */
+
+/*contact -link start*/
+.contact-link{
+    text-align: center;
+}
+.media-button .btnn{
+    border: none;
+    border-radius: 32px;
+    background-color: white;
+    cursor: pointer;
+    font-size: 30px;
+    margin: 12px;
+    transition: 0.4s;
+    width: 50px;
+}
+.btnn:hover{
+    background-color: gray;
+}
+.achivement-contact::after{
+    content: '';
+    display: table;
+    clear: both;
+}
+/*contact -link end*/
+
+
+/*footer start*/
+.footer{
+    background-color: black;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.8rem;
+}
+
+.footer-menu a{
+    display: block;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    color: white;
+    margin: 15px;
+}
+.footer-menu a:hover{
+    color: gray;
+}
+.footer-des{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.footer::after{
+    content: '';
+    display: table;
+    clear: both;
+}
+
+
+
+
+
+
+/*footer start*/
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* <!-- .Achivment-container section start --> */
+
+
+
+
+
+

@@ -1,0 +1,63 @@
+input[type=text]{
+    width: 100%;
+    margin: 20px 0;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    border: 2px solid tomato;
+    border-radius: 5px;
+    background-color: rgb(177, 171, 171);
+}
+#Search{
+    background-image: url(icon.png);
+    background-repeat: no-repeat;
+    background-size: 1.5rem;
+    padding: 10px 40px;
+    background-position: 9px 5px;
+    /* background-position: 8px 5px; ekhne x and y er man ase..8px mane dane bame 8 px sore ashbe..r 10 px mane upor niche 10px name ashbe */
+    background-color: rgb(187, 186, 183);
+    width: 150px;
+    transition: width 0.3s ease-in-out;
+}
+#Search:focus{
+    background-color: antiquewhite;
+    width: 70%;
+}
+/*part 2 start*/
+textarea{
+    resize: none;
+    width: 30%;
+    height: 300px;
+    margin: 20px;
+    border: 3px solid gray;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: rgb(162, 252, 252);
+    font-size: 1.3rem;
+    transition: width 0.5s ease-in-out;
+    color: rgb(7, 7, 6);
+}
+textarea:focus{
+    background-color: aqua;
+    width: 50%;
+} 
+input[type=button], input[type=Reset]{
+    margin-left: 20px;
+    background-color: rgb(202, 115, 181);
+    color: white;
+    height: 40px;
+    width: 100px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+select{
+    width: 30%;
+    margin-left: 20px;
+    padding: 10px;
+    background-color: rgb(254, 240, 255);
+    border: none;
+    border-radius: 10px;
+}
+select:focus{
+    background-color:rgb(202, 120, 105);
+    font-weight: bold;
+}

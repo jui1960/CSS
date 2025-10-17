@@ -1,0 +1,25 @@
+.main{
+    background-color: aqua;
+    height: 400px;
+    width: 80%;
+    position: relative;
+    
+}
+.desc{
+    background-color: gray;
+    height: 200px;
+    width: 200px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+/* position er maddhome horigental and vartical a cneter ana jai tar jonno
+main a *possition :relative korte hobe tarpor
+
+jake centar a nia asha lagbe tar modde likhte hbe
+
+*position:absulate
+top:50%
+left:50%
+transform:translate(-50%,-50%)*/

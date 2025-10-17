@@ -1,0 +1,15 @@
+.main{
+    width: 80%;
+    background-color: pink;
+    height: 400px;
+    margin: 0 auto;
+    display: flex;
+    /* Horigental center er jnno*/
+    justify-content: center; 
+    align-items: center;/* vertically center er jnno */
+}
+.desc{
+    background-color: gray;
+    width: 300px;
+    height: 200px;
+}

@@ -1,0 +1,16 @@
+
+.nav-menu{
+    background-color: palevioletred;
+    display: flex;
+    justify-content: flex-end;
+    padding: 1% 7%;
+}
+.nav-menu a{
+    text-decoration: none;
+    padding: 20px;
+    color: white;
+}
+.nav-menu a:hover{
+    background-color: gray;
+    border-radius: 10px;
+}

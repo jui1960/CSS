@@ -1,0 +1,8 @@
+ p::first-letter{
+    color: red;
+    font-size: 2rem;
+}
+p::selection{
+    background-color: rgb(31, 25, 25);
+    color: rgb(168, 114, 114);
+}

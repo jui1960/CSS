@@ -1,0 +1,10 @@
+body{
+    background-image: url(bak.jpg);
+    background-repeat: no-repeat;
+    background-color: white;
+    margin-left: 100px;
+    padding: 10px;
+    background-position: right top;
+    background-attachment: fixed;
+    background-size: 30rem;
+}

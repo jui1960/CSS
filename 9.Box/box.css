@@ -1,0 +1,15 @@
+body{
+    background-color: blueviolet;
+}
+h1 p{
+    color: rgb(155, 38, 38);
+    background-color: azure;
+}
+#div1 p{
+
+    background-color: rgb(168, 15, 110);
+
+    width: 300px;
+    height: 400px;
+
+}

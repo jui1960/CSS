@@ -1,0 +1,142 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body{
+    width: 96%;
+    margin: auto;
+    box-shadow: 0.1rem 0.1rem 0.1rem #c4c4c4 , -0.1rem 0 0.1rem #c4c4c4;
+    
+}
+[class*="col-"]{
+    float: left;
+    padding: 10px;
+}
+[class*="col-"]{
+    width: 100%;
+}
+
+/* header section start */
+.head{
+    background-color: rgb(203, 151, 252);
+    text-align: center;
+}
+.image img{
+    height: 90px;
+    text-align: left;
+}
+.nav-menu a{
+    display: block;
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 1.3rem;
+    text-decoration: none;
+    margin: 13px;
+    /* transition: .5s; */
+    font-weight: bold;
+    padding: 10px;
+}
+.nav-menu a:hover{
+    background-color: rgb(207, 203, 203);
+    transform: scale(1.09);
+    transition: 1s;
+    border-radius: 10px;
+    color: black;
+    /* display: inline-block; */
+}
+.head::after{
+    content: '';
+    display: table;
+    clear: both;
+}
+    /* banner section start  */
+.articel{
+    padding: 10px;
+}
+.articel h1{
+    width: 250px;
+    margin: 0 auto;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.articel p{
+    text-align: center;
+}
+
+.aside{
+    padding: 10px;
+}
+
+.aside img{
+    width: 100%;
+    border: 3px solid black;
+}
+.banner::after{
+    content: '';
+    display: table;
+    clear: both;
+}
+
+/* banner section end  */
+
+/* about section start*/
+
+#about{
+    background-color: rgb(95, 95, 95);
+    text-align: center;
+}
+
+.headd h1{
+    font-family: "Italianno", cursive;
+    font-size: 4rem;
+    color:white;
+    text-align: center;
+    font-weight: normal;
+}
+.card{
+    background-color: #a8a8a8;
+    padding: 2%;
+    border-radius: 10px;
+}
+
+
+.title{
+    font-size: 2rem;
+    font-weight: normal;
+    padding: 15px 0;
+    color: white;
+}
+.card-des p{
+    font-size: 0.9rem;
+    padding: 10px;
+    text-align: justify;
+    margin-bottom: 30PX;
+    
+}
+.bt{
+    padding:5px 80px;
+    background-color: orange;
+    border: none;
+    box-shadow: 0.1rem 0.1rem 0.1rem #635e5e;
+    border-radius: 5px;
+    margin-bottom: 25px; 
+}
+#about::after{
+    content: '';
+    display: table;
+    clear: both;
+} 
+
+
+
+
+
+/* about section end */
+
+
+/* <!-- main section end --> */

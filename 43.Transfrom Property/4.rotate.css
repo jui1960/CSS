@@ -1,0 +1,16 @@
+.div1{
+    height: 200px;
+    width: 200px;
+    background-color: brown;
+    margin: 0 auto; /*block eliment ke center a ane*/
+    margin-top: 50px;
+}
+h1{
+    text-align: center;
+    padding-top:60px;
+}
+.div1:hover{
+    background-color: palevioletred;
+    transition: 3s;
+    transform: scale(2) rotate(360deg); /*transform: rotate(-360deg)=ulto dik theke rotate hobe;*/
+}

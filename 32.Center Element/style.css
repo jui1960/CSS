@@ -1,0 +1,12 @@
+/**{
+    margin: 0 auto;
+}*/
+.main{
+    text-align: center;
+    background-color: palevioletred;
+}
+h1{
+    width: 100px;
+    margin: 0 auto; /* কোনো বল্ক এলিমেন্টের width দিলে margin 0 auto  kore  dite hbe,,nahole kono kaj korbe na*/
+    
+}

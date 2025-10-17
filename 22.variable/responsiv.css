@@ -1,0 +1,33 @@
+/*variable declare er jnnno *:root* dite hoi*/
+:root{
+    --jui-color:rgb(235, 9, 141);
+    --jannati-color:gray;
+}
+div{
+    height: 250px;
+    width: 250px;
+    
+}
+.div1{
+    background-color:var(--jui-color); /*variabe declare*/
+    position: absolute;
+    left: 150px;
+    top: 160px;
+    z-index: 1;
+}
+.div2{
+    background-color:var(--jannati-color,green) ;/*gree holo fallback color,,mane variable kaj na korle fallback value kaj krbe*/
+    position: absolute;
+    z-index: 2;
+}
+
+
+
+/*responsiv korar jnno *@media screen and(max-width: 400px) dite hbe,,er mane page ta 400px er moddhe thkle black,red color dekhabe */
+
+@media screen and (max-width:700px) {
+    :root{
+        --jui-color:rgb(11, 12, 11);
+        --jannati-color:rgb(185, 11, 11);
+    }   
+}

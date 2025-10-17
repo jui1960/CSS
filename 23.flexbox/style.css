@@ -1,0 +1,17 @@
+.flex-container{
+    background-color: aqua;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;   /*flex-flow: wrap row;* eksathe 2 ta property use kora jai*/
+    justify-content: center;
+    justify-content: space-between; /*space around* dile sob gular modde  space hobe*/
+    height: 200px;
+    align-items: center;/*flex-end,flex-start use korte prbo*/
+}
+.flex-container > div{
+    width: 100px;
+    background-color: rebeccapurple;
+    font-size: 35px;
+    margin: 10px;
+    padding: 20px;
+}

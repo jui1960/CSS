@@ -1,0 +1,16 @@
+.grid-container{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    grid-template-rows: auto auto auto auto;  
+    align-content: center;
+}
+.grid-container > div{
+    background-color: rgb(211, 107, 23);
+    border: 1px solid black;
+    text-align: center;
+    padding: 10px;
+}
+.one{
+    grid-column: 1 /span 3;/*1 theke start hoi,,3 porjonto jabe,end hbe*/
+    grid-row: 1 / 6;
+}

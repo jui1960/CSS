@@ -1,0 +1,30 @@
+.main{
+    background-color: tomato;
+    height: 300px;
+    width: 300px; 
+    margin: 0 auto;             /* width= jake nia transition/kaj korte chassi
+    5s= koto somoy er jnno transition krte chassi
+    linear= transition timing function..mane jeivabe jabe oivabei ashbe
+    1s= transition delay ..mane koto somoy por transition hbe 
+ */transition: width 1s,height 2s,linear0.3ms,transform 2s;
+    /* transition-property: width;
+    transition-duration: 1s;
+    transition-delay: 0.5ms;
+    transition-timing-function: ease-in-out; */
+}
+.main:hover{
+    width: 500px;
+    height: 700px;
+    transform: rotate(360deg);
+}
+h1{
+    font-size: 2.5rem;
+    color:white;
+    text-align: center;
+    transition-property: font-size;
+    transition-duration: 2s;
+}
+h1:hover{
+    font-size: 4rem;
+}
+   

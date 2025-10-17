@@ -1,0 +1,12 @@
+.grid-container{
+    display: grid;
+    /*grid-template-columns: auto auto auto/*grid-template-column:repeat(4,25%0*/
+    grid-template-columns:3fr 1fr 1fr 1fr;/* fr mane fraction..protome 3 ta column er jaiga nibe,,then 1 ta 1 ta*/
+    /*grid-template-column:repeat(5, 1fr) er mane 5 ti soman column a vag hoia jbe*/
+}   
+.grid-container > div{
+    border: 1px solid black;
+    text-align: center;
+    padding: 10px;
+    
+}

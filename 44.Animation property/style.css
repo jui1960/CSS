@@ -1,0 +1,45 @@
+img{
+    width: 200px;
+    height: 250px;
+    border: 5px solid black;
+    display: block;
+    margin: 0 auto;
+    margin-top: 100px;
+    border-radius: 50%;
+    /* animation-name: img-jui;
+    animation-duration: 10s; */
+}
+img:hover {
+    animation-name: img-jui;
+    animation-duration: 3s;
+    animation-fill-mode: forwards;
+    /* animation-fill-mode: forwards; er maddhome image hobar korar por last color ei thakbe */
+}
+@keyframes img-jui {
+
+    0%{
+        border-color: aqua;
+        box-shadow: 7px 7px 7px rgb(133, 114, 114);
+    }
+    50%{
+        border-color: brown;
+        box-shadow: 8px 5px 7px yellow;
+    }
+    100%{
+        border-color: blueviolet;
+        box-shadow:5px 5px 7px red;
+    }
+   /* form{
+    border-color:orange;
+   }
+   to{
+    border-color: red;
+   }  */
+}
+
+/* @keyframes img-jui {
+form{
+}
+to{
+}
+er maddhome animation sate kora hoi..tobe image er modde,,image name o image duration sate kore dite hoi*/

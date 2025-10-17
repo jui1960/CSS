@@ -1,0 +1,14 @@
+h1 ,h2{
+    background-color: green;
+    display: inline;
+}
+.a1{
+    width: 600px;
+    margin: auto;
+    border: 3px gray solid;
+}
+.a2{
+    max-width: 600px;
+    margin: auto;
+    border: 3px solid green;
+}

@@ -1,0 +1,8 @@
+li:nth-child(odd){
+    background-color: black;
+    color: rgb(196, 11, 11);
+} 
+.demo li:nth-child(even){
+    background-color: black;
+    color: rebeccapurple;
+}

@@ -1,0 +1,9 @@
+img{
+    height: 600px;
+    width: 500px;
+    opacity: 0.5;
+}
+img:hover{
+    opacity: 1;
+  
+}

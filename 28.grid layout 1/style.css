@@ -1,0 +1,13 @@
+.grid-container{
+    display: grid;
+    grid-template-columns: 100px auto auto auto;/*1st column 100px nibe,,r porer 3 ta icca moto nibe*/
+    grid-template-rows: 100px auto auto auto;/* 1st row-100px,2nd-3rd-4th auto*/
+    background-color: aqua;
+    grid-gap: 10px 50px;/*1st ta row,2nd ta column*/
+}
+.grid-container > div{
+    background-color: orange;
+    border: 1px solid black;
+    text-align: center;
+    padding: 5px;
+}

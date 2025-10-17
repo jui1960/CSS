@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+    /* font-size: 62.5%; 
+    er mane 1rem = 10px */
+    font-family: "Roboto", sans-serif;
+    /* font-family: "Italianno", cursive; */
+}
+body{
+    background-color: #fff;
+    margin: auto;
+    width: 120rem;
+    max-width: 100%;
+    box-shadow: 0.1rem 0.1rem 0.1rem #c4c4c4 , -0.1rem 0 0.1rem #c4c4c4 ;
+   
+}
+
+/* <!-- header section start --> */

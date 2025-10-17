@@ -1,0 +1,22 @@
+.header{grid-area: header;}
+.menu{grid-area: menu;}
+.main{grid-area: main;}
+.aside{grid-area: aside;}
+.footer{grid-area: footer;}
+
+.grid-container{
+    display: grid;
+    /*grid-template-columns: auto auto auto auto auto auto;*/
+    grid-template-areas:
+    'header header header header header header' /*6 ta header name a column nibe*/
+    'menu main main main aside aside'
+    'menu footer footer footer footer footer';   
+}
+.grid-container > div{
+    background-color: rgb(253, 129, 14);
+    font-size: 2rem;
+    padding: 10px;
+    border: 1px solid black;
+    text-align: center;
+    align-content: center;
+}
